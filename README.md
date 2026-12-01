@@ -188,10 +188,12 @@ int main()
 # Result
 Thus, the program to traverse a doubly linked list is verified successfully.
 
-EXP NO: 19 – C Program to Insert an Element in Doubly Linked List
-Aim: To write a C program to insert an element in a doubly linked list.
+# EXP NO: 19 – C Program to Insert an Element in Doubly Linked List
+# Aim
+To write a C program to insert an element in a doubly linked list.
 
-Algorithm:
+# Algorithm
+
 1. Define a structure for a doubly linked list node.
 2. Create a new node and allocate memory.
 3. Store the given value in the new node.
@@ -200,7 +202,8 @@ Algorithm:
 6. Set the new node's prev pointer to the last node.
 7. Set the last node's next pointer to the new node.
 8. Display the doubly linked list.
-Program:
+   
+# Program
 ```
 #include <stdio.h>
 #include <stdlib.h>
